@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>todo app</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+
+  <body>
+    <!--  -->
+    <div id="overlay">
+      <div id="spinner"></div>
+    </div>
+    <!--  -->
+    <div class="input-block">
+      <input id="task-input" type="text" placeholder="введите задачу" />
+      <button id="add-task-button">
+        <img src="./assets/icons/square-plus.svg" class="icons" alt="add" />
+      </button>
+    </div>
+    <!--  -->
+    <div>
+      <button id="download-button" class="download-button">
+        Получить задачи
+        <img src="./assets/icons/arrow-down-to-line.svg" alt="download" />
+      </button>
+    </div>
+    <!--  -->
+    <div id="todos-container"></div>
+    <button id="delete-completed-button">Удалить выполненные</button>
+    <!--  -->
+    <script src="/src/app.js" type="module"></script>
+  </body>
+</html>
